@@ -1,2 +1,2 @@
 * 安裝node.js
-  *Electorn
+  * Electorn
