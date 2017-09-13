@@ -4,3 +4,6 @@
  * [第3週](week3.md)
  * [第4週](week4.md)
  * [第5週](week5.md)
+ * [第6週](week6.md)
+ * [第7週](week7.md)
+ * [第8週](week8.md)
